@@ -15,9 +15,9 @@
   "author": "Rodrick Alcantara <rialcantara21@gmail.com>",
   "license": "MIT",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "node init && vite --host 0.0.0.0",
     "clean": "rm -rf ./build",
-    "build": "pnpm clean && vite build",
+    "build": "node init && pnpm clean && vite build",
     "release": "changeset tag",
     "preview": "vite preview",
     "encode:env": "cat .env | base64 -w 0 > .env-encoded",

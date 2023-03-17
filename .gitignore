@@ -7,8 +7,6 @@ build
 dist
 
 .DS_Store
-.env
-.env.*
 .env-encoded
 .npmrc
 *.tsbuildinfo
@@ -26,3 +24,4 @@ logs
 *.log
 *-debug.log*
 *-error.log*
+config.bat
